@@ -45,4 +45,4 @@ The parts that come from EyeVector stay under its MIT License, so keep [LICENSE-
 ## Credit
 Based on [EyeVector](https://github.com/lily4093-ai/EyeVector) by lily4093-ai, used under the MIT License (see [LICENSE-EyeVector](LICENSE-EyeVector)).
 
-*Not affiliated with or endorsed by any server. Check your server's rules before using it.*
+*ClaimVector is designed specifically for lifesteal.net, and it is allowed on that server. It is not affiliated with or endorsed by lifesteal.net.*
