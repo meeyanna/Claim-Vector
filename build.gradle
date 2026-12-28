@@ -30,5 +30,5 @@ java {
 }
 
 jar {
-	from("LICENSE-EyeVector")
+	from("LICENSE", "LICENSE-EyeVector")
 }

@@ -6,7 +6,7 @@
 	"description": "Throw two or three claim finders to locate a claim. Coordinates show in the top right of your screen.",
 	"authors": ["meeyanna"],
 	"contact": {},
-	"license": "All-Rights-Reserved",
+	"license": "0BSD",
 	"icon": "assets/claimvector/icon.png",
 	"environment": "client",
 	"entrypoints": {

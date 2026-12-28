@@ -37,6 +37,11 @@ cd Claim-Vector
 
 Then run `gradlew.bat build` on Windows, or `./gradlew build` on macOS and Linux. The jar is created in `build/libs`.
 
+## License
+Do anything you like with ClaimVector. No credit needed. See [LICENSE](LICENSE) (0BSD).
+
+The parts that come from EyeVector stay under its MIT License, so keep [LICENSE-EyeVector](LICENSE-EyeVector) with any copy.
+
 ## Credit
 Based on [EyeVector](https://github.com/lily4093-ai/EyeVector) by lily4093-ai, used under the MIT License (see [LICENSE-EyeVector](LICENSE-EyeVector)).
 
